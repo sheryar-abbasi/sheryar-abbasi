@@ -106,7 +106,6 @@ I enjoy building responsive websites, designing user interfaces, and solving pro
 - Web Development
 
 - ## 🌐 Connect With Me
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sheryar-abbasi-272013407/)
 - Software Development
 - IT and Computer Science Roles
