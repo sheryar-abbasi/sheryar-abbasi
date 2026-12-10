@@ -15,7 +15,6 @@ BS Computer Science Student | Aspiring Front-End & Software Developer
 ## 👨‍💻 About Me
 
 I am a BS Computer Science student at SZABIST Islamabad with an interest in front-end development and software development.
-
 I enjoy building responsive websites, designing user interfaces, and solving programming problems. I am currently learning JavaScript and improving my technical skills through practical projects.
 
 - 🎓 BS Computer Science — SZABIST Islamabad
