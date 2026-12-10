@@ -60,21 +60,30 @@ I enjoy building responsive websites, designing user interfaces, and solving pro
 ![Chrome DevTools](https://img.shields.io/badge/Chrome%20DevTools-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 ---
+## 🚀 Featured Projects
 
-## 🚀 Projects
+### 1. Responsive Business Website
 
-### Responsive Business Website
-- Developed using HTML and CSS.
-- Includes Home, About, Services and Contact sections.
-- Designed service cards and tested mobile layouts.
+A responsive business website built using HTML,
+CSS, Flexbox and JavaScript.
 
-### Login & Registration Pages
-- Created login and registration forms.
-- Structured web pages using HTML and CSS.
+- [Source Code](https://github.com/sheryar-abbasi/responsive-business-website)
+- [Live Demo](https://sheryar-abbasi.github.io/responsive-business-website/)
 
-### C++ Programming Exercises
-- Developed logic-based programs.
-- Practiced loops, arrays, functions and conditional statements.
+### 2. Login & Registration Forms
+
+A responsive front-end form interface built using
+HTML and CSS for educational purposes.
+
+- [Source Code](https://github.com/sheryar-abbasi/login-registration-pages)
+- [Live Demo](https://sheryar-abbasi.github.io/login-registration-pages/)
+
+### 3. Student Result Management System
+
+A C++ console application that calculates total
+marks, percentage, grade and pass/fail status.
+
+- [Source Code](https://github.com/sheryar-abbasi/student-result-management-system)
 
 ---
 
@@ -104,11 +113,11 @@ I enjoy building responsive websites, designing user interfaces, and solving pro
 
 - Front-End Development
 - Web Development
+- Software Development
+- IT and Computer Science Roles
 
 - ## 🌐 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sheryar-abbasi-272013407/)
-- Software Development
-- IT and Computer Science Roles
 
 Available for on-site, hybrid and remote opportunities.
 
