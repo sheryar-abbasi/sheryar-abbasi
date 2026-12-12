@@ -61,15 +61,7 @@ I enjoy building responsive websites, designing user interfaces, and solving pro
 ---
 ## 🚀 Featured Projects
 
-### 1. Responsive Business Website
-
-A responsive business website built using HTML,
-CSS, Flexbox and JavaScript.
-
-- [Source Code](https://github.com/sheryar-abbasi/responsive-business-website)
-- [Live Demo](https://sheryar-abbasi.github.io/responsive-business-website/)
-
-### 2. Login & Registration Forms
+### 1. Login & Registration Forms
 
 A responsive front-end form interface built using
 HTML and CSS for educational purposes.
@@ -77,7 +69,7 @@ HTML and CSS for educational purposes.
 - [Source Code](https://github.com/sheryar-abbasi/login-registration-pages)
 - [Live Demo](https://sheryar-abbasi.github.io/login-registration-pages/)
 
-### 3. Student Result Management System
+### 2. Student Result Management System
 
 A C++ console application that calculates total
 marks, percentage, grade and pass/fail status.
